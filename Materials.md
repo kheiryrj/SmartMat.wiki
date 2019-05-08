@@ -1,4 +1,8 @@
 * Velostat
 * Copper Tape
 * Double-sided Tape
-* Wires and Resistors
+* Wires
+* 220 Ohm Resistors (x48)
+* 74LS151 Multiplexer (x6)
+* 74HC595N Shift Register (x6)
+* Arduino UNO
