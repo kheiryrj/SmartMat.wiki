@@ -1,0 +1,1 @@
+For our group final we designed and built a prototype Smart Mat.
