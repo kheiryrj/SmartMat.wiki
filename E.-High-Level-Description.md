@@ -6,4 +6,8 @@ Insert pictures of mat
 
 **Circuit:**
 
-Our circuit was composed of (6) 74LS151 multiplexers, (6 )74HC595N shift registers, (44) 220 ohm resistors, and an Arduino UNO. The rows of copper tape went into the multiplexers and the columns went into the shift registers. We daisy chained all six of the shift registers together so we could minimize the number of Arduino digital pins needed.
+Our circuit was composed of (6) 74LS151 multiplexers, (6 )74HC595N shift registers, (44) 220 ohm resistors, and an Arduino UNO. The rows of copper tape went into the multiplexers and the columns went into the shift registers. We daisy chained all six of the shift registers together so we could minimize the number of Arduino digital pins needed. A positive/high voltage is applied to each column of copper strips one by one, while also going through each row of copper strips and reading its voltage.
+
+Insert picture of circuit diagram
+
+**Code:**
