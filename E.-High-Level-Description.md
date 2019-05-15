@@ -29,3 +29,17 @@ Arduino Pins
 
 **Code:**
 
+We used code from an example pressure sensor matrix project made by Marco Reps. This original code is uploaded to our [GitHub](https://github.com/kheiryrj/SmartMat/blob/master/sensor_matrix_arduino.ino). The code had libraries that were supposed to make the mapping of the sensor matrix faster however we could not get these functions to work with our prototype. Our final code ended up being a modified version without the faster functions. 
+
+We also were able to remove the portion of the code that referred to an analog to digital converter. The microcontroller we used, Arduino UNO, already has the capability to convert analog to digital so we did not need an external ADC like the example project did. 
+
+In the code we kept the FastGPIO library which is used in the “loop” method. This method cycles through the rows and columns of the matrix. The reading from the multiplexers is then read by the serial monitor and used for the Python code to create the heat map.
+
+The Python code was used for creating the heat maps of pressure readings. The original code can be found [here](https://github.com/kheiryrj/SmartMat/blob/master/pc-software.py) and is from the same project as our example Arduino code. We modified the original code to include another plot using the Python matplot library. This plot was a heat map of different foot placements. The intended purpose is to guide users through specified moves by showing where their feet should be on the mat. For our prototype we included 3 different moves.
+
+The Python program compares where the pressure the user is placing on the mat is and the range constraints of the specified move. Once these match up the program will move on to the next move.
+
+![](https://user-images.githubusercontent.com/47231937/57796987-6c832d00-7717-11e9-9c1f-75871af66aa7.png) 
+
+Right: Current mapping of pressure on map
+Left: Where user should move to
