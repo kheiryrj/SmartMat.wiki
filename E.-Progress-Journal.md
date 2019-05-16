@@ -10,3 +10,4 @@ Once we moved on to the larger prototype, we faced many issues in the constructi
 
 Although our final mat still showed some of the same glitches as the first prototype, (i.e. slow display, a few rows being high always), it was much easier to see where pressure was being applied. Using this information, a program was created to direct a user where to stand to make it more "workout" related. The main issues came from animating the two plots using different data, through the matplotlib library. Eventually, this problem was resolved, however, appearance of this application could have been better. These are minor touches that could be worked out in a final production setting.
 
+![work log and cost spreadsheet](https://github.com/kheiryrj/SmartMat/blob/master/worklogCost.png)
