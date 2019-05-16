@@ -10,6 +10,8 @@ Once we moved on to the larger prototype, we faced many issues in the constructi
 
 Although our final mat still showed some of the same glitches as the first prototype, (i.e. slow display, a few rows being high always), it was much easier to see where pressure was being applied. Using this information, a program was created to direct a user where to stand to make it more "workout" related. The main issues came from animating the two plots using different data, through the matplotlib library. Eventually, this problem was resolved, however, appearance of this application could have been better. These are minor touches that could be worked out in a final production setting.
 
+![plot](https://user-images.githubusercontent.com/47231937/57796987-6c832d00-7717-11e9-9c1f-75871af66aa7.png)
+
 Work log and cost of prototype can be found in the image below. Overall, 28+ hours were recorded and $50 was spent on creating these two prototypes (not including individual hours and materials we already owned/were borrowing).
 
 ![work log and cost spreadsheet](https://github.com/kheiryrj/SmartMat/blob/master/worklogCost.png)
